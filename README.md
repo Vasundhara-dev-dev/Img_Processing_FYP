@@ -23,4 +23,4 @@ This repository contains the source code and datasets for a project focused on p
 ### Features
 1. **Image Preprocessing**: Automated image preprocessing and OCR text extraction using OpenCV and Pytesseract.
 2. **Model Architecture**: A multimodal CNN that fuses spatial visual features and linguistic data via a concatenation layer.
-3. **Evaluation**: Model validation using Stratified K-Fold cross-validation, ROC-AUC analysis, and confusion matrices.
+3. **Evaluation**: Model validation using Stratified K-Fold cross-validation, ROC-AUC analysis, and confusion matrix.
