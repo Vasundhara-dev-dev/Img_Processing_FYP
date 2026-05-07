@@ -8,7 +8,7 @@ This repository contains the source code and datasets for a project focused on p
    * **Original Handwritten**: The original answers dataset of handwritten scripts used for training and testing the model.
    * **AI Generated Handwritten**: AI-generated answers of the same questions to train and test the model.
    * **AI Generated Digital**: AI-generated images of questions & answers from AI tools to train and test the model.
-* **Img_Processing_Multi_Modal_SimpleConcat.ipynb**: Code file in which 5-fold cross-validation and image preprocessing techniques are applied to the dataset.
+* **Img_Processing_Multi_Modal_SimpleConcat.ipynb**: Code file implementing a multimodal CNN architecture with OCR-based feature extraction and Stratified 5-Fold cross-validation for multilingual handwriting classification.
 
 ## Getting Started
 
